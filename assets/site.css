@@ -1,0 +1,155 @@
+/* Ave website. Colours are the app's generated palette (app ui/theme/Color.kt); type is the
+   app's EB Garamond for the prayer-book voice and the system sans for interface text. */
+@font-face { font-family: "EB Garamond"; src: url("fonts/eb-garamond-regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "EB Garamond"; src: url("fonts/eb-garamond-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "EB Garamond"; src: url("fonts/eb-garamond-semibold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+
+:root {
+  color-scheme: light dark;
+  --surface: #FFF8F4; --low: #FFF1E6; --container: #FBEBDD; --high: #F5E6D8;
+  --text: #221A12; --muted: #544432; --line: #DAC3AC;
+  --plum: #8B4679; --plum-deep: #702E60; --brand: #6B2D5C; --on-brand: #FFF8F4;
+  --gold: #7D5700; --select: #FFD7EF;
+  --serif: "EB Garamond", Garamond, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --wrap: 70rem; --read: 36rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #19120A; --low: #221A12; --container: #261E16; --high: #312920;
+    --text: #EFE0D2; --muted: #DAC3AC; --line: #544432;
+    --plum: #FFADE5; --plum-deep: #FFD7EF; --gold: #F3BE62; --select: #702E60;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scrollbar-color: var(--line) var(--surface); }
+body { margin: 0; background: var(--surface); color: var(--text); font: 1.0625rem/1.6 var(--sans); }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--plum); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--plum); outline-offset: 3px; border-radius: 4px; }
+::selection { background: var(--select); color: var(--text); }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.15; letter-spacing: -.01em; text-wrap: balance; margin: 0; }
+p { margin: 0 0 1em; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--brand); color: var(--on-brand); padding: .6rem 1rem; z-index: 2; }
+.skip:focus { left: 1rem; top: 1rem; }
+
+.mark { width: 1.6em; height: 1.6em; fill: var(--gold); flex: none; }
+
+/* Header */
+.top { max-width: var(--wrap); margin: 0 auto; padding: 1rem 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.brand { display: inline-flex; align-items: center; gap: .15rem; color: var(--text); text-decoration: none; font: 600 1.6rem/1 var(--serif); min-height: 48px; }
+.top nav { display: flex; gap: .25rem; }
+.top nav a { color: var(--text); text-decoration: none; padding: .7rem .8rem; border-radius: 8px; }
+.top nav a:hover { background: var(--container); }
+
+/* Hero */
+.hero { max-width: var(--wrap); margin: 0 auto; padding: 2rem 1.25rem 4rem; display: grid; gap: 3rem; align-items: center; grid-template-columns: 1fr; }
+.hero h1 { font-size: clamp(2.6rem, 6.4vw, 4.6rem); line-height: 1.02; letter-spacing: -.02em; }
+.hero h1 em { color: var(--plum); font-style: italic; }
+.lede { font-size: 1.2rem; color: var(--muted); max-width: 34rem; margin: 1.5rem 0 2rem; }
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; }
+.cta-note { margin: 0; color: var(--muted); font-size: .95rem; }
+.badge { display: inline-block; margin-left: -.55rem; border-radius: 10px; }
+.badge img { height: 4.25rem; width: auto; }
+.hero-shot { margin: 0; background: var(--brand); border-radius: 16px; padding: 2.5rem 2.5rem 0; overflow: hidden; height: 34rem; display: flex; justify-content: center; }
+.hero-shot img { width: 100%; max-width: 17.5rem; border-radius: 20px 20px 0 0; align-self: flex-start; }
+@media (min-width: 56rem) {
+  .hero { grid-template-columns: 1.25fr 1fr; padding-top: 3rem; gap: 4rem; }
+  .hero-shot { height: 38rem; }
+}
+
+/* Painting band */
+.band { margin: 0 auto; max-width: 90rem; }
+.band img { width: 100%; height: min(62vw, 34rem); object-fit: cover; }
+.band figcaption, .cat-art figcaption { font: italic 1rem/1.4 var(--serif); color: var(--muted); padding: .6rem 1.25rem 0; text-align: right; }
+.band figcaption a, .cat-art figcaption a { color: inherit; }
+
+/* Features */
+.feature { max-width: 60rem; margin: 0 auto; padding: 5rem 1.25rem 0; display: grid; gap: 2.5rem; align-items: center; }
+.feature h2, .prayers h2, .private h2 { font-size: clamp(2rem, 4vw, 2.75rem); margin-bottom: 1rem; }
+.feature-text p { max-width: 32rem; }
+.shot { margin: 0; justify-self: center; }
+.shot img { width: 16rem; border-radius: 22px; border: 1px solid var(--line); }
+@media (min-width: 48rem) {
+  .feature { grid-template-columns: 1fr auto; gap: 4rem; }
+  .feature.flip { grid-template-columns: auto 1fr; }
+  .feature.flip .feature-text { order: 2; }
+}
+
+/* Prayer list on the landing page */
+.prayers, .private, .closing { max-width: var(--wrap); margin: 0 auto; padding: 6rem 1.25rem 0; }
+.prayers .sub { color: var(--muted); }
+.cats { display: grid; gap: 2rem 2.5rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); margin-top: 2rem; }
+.cat { border-top: 1px solid var(--line); padding-top: 1rem; }
+.cat h3 { font: 600 1.3rem/1.2 var(--serif); color: var(--gold); margin-bottom: .5rem; }
+.cat ul { list-style: none; margin: 0; padding: 0; }
+.cat li { font: 1.25rem/1.3 var(--serif); }
+.cat li a { display: inline-block; padding: .35rem 0; color: var(--text); text-decoration-color: var(--line); }
+.cat li a:hover { color: var(--plum); text-decoration-color: currentColor; }
+.la { font: .75rem/1 var(--sans); letter-spacing: .02em; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: .15rem .35rem; vertical-align: .2em; margin-left: .25rem; }
+
+/* Private */
+.plain { list-style: none; padding: 0; margin: 0; max-width: 40rem; }
+.plain li { padding: .55rem 0 .55rem 1.75rem; position: relative; }
+.plain li::before { content: ""; position: absolute; left: 0; top: .9rem; width: .85rem; height: .85rem; background: var(--gold);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 12'%3E%3Cpath d='M4 0h2v12H4zM1 3h8v2H1z'/%3E%3C/svg%3E") center/contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 12'%3E%3Cpath d='M4 0h2v12H4zM1 3h8v2H1z'/%3E%3C/svg%3E") center/contain no-repeat; }
+
+/* Closing */
+.closing { text-align: center; padding-bottom: 6rem; }
+.closing h2 { font-style: italic; font-size: clamp(2.2rem, 5vw, 3.4rem); color: var(--plum); }
+.closing p { color: var(--muted); font-size: 1.15rem; margin: .75rem 0 1.5rem; }
+.closing .badge { margin-left: 0; }
+
+/* Reading pages */
+.reading { max-width: var(--read); margin: 0 auto; padding: 1rem 1.25rem 5rem; }
+.reading.wide { max-width: 48rem; }
+.reading > h1 { font-size: clamp(2.4rem, 6vw, 3.4rem); margin: 1.5rem 0 1rem; }
+.crumbs { font-size: .95rem; color: var(--muted); padding: .5rem 0; }
+.crumbs a { color: var(--muted); }
+.prayer-head { text-align: center; margin: 2.5rem 0 1.5rem; }
+.prayer-head h1 { font-size: clamp(2.4rem, 7vw, 3.25rem); }
+.meta { color: var(--muted); margin: .75rem 0 0; font-size: .95rem; }
+.ornament { display: flex; align-items: center; gap: .5rem; margin: 2rem auto; max-width: 14rem; }
+.ornament span { flex: 1; height: 1px; background: var(--line); }
+.ornament .mark { width: 1.4rem; height: 1.4rem; }
+.text p { font: 1.375rem/1.6 var(--serif); margin: 0 0 1.1em; hyphens: manual; }
+.latin { margin-top: 3rem; }
+.latin h2 { font: 600 1.2rem/1 var(--serif); color: var(--gold); margin-bottom: 1.25rem; text-align: center; }
+.rubric { display: inline-block; width: .55em; height: .66em; fill: var(--plum); vertical-align: baseline; margin: 0 .05em; }
+.vr { color: var(--plum); font-weight: 600; }
+.source { font: italic 1.05rem/1.5 var(--serif); color: var(--muted); text-align: center; }
+.source .cite { font-size: .9rem; overflow-wrap: anywhere; }
+.source a { color: inherit; }
+.app-cta { background: var(--low); border: 1px solid var(--line); border-radius: 16px; padding: 1.75rem 1.5rem 1.25rem; margin: 3.5rem 0 0; }
+.app-cta h2 { font-size: 1.75rem; margin-bottom: .6rem; }
+.app-cta p { color: var(--muted); }
+.related { margin-top: 3.5rem; }
+.related h2 { font-size: 1.75rem; margin-bottom: .75rem; }
+.related ul { list-style: none; padding: 0; margin: 0 0 1rem; columns: 2 12rem; column-gap: 2rem; }
+.related li { font: 1.2rem/1.3 var(--serif); break-inside: avoid; }
+.related li a { display: inline-block; padding: .35rem 0; }
+
+/* Prayers index */
+.cat-block { margin-top: 3.5rem; }
+.cat-art { margin: 0 0 1.5rem; }
+.cat-art img { width: 100%; aspect-ratio: 1.8; object-fit: cover; border-radius: 16px; }
+.cat-art figcaption { padding: .5rem 0 0; }
+.cat-block h2 { font-size: 2.1rem; margin-bottom: .5rem; }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li { border-bottom: 1px solid var(--line); display: flex; align-items: baseline; gap: .5rem; }
+.rows li a { flex: 1; display: block; padding: .9rem 0; text-decoration: none; color: var(--text); }
+.rows li a:hover .t { color: var(--plum); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.rows .t { display: block; font: 600 1.3rem/1.25 var(--serif); }
+.rows .p { display: block; font: 1.05rem/1.4 var(--serif); color: var(--muted); margin-top: .2rem; }
+
+/* Footer */
+.foot { border-top: 1px solid var(--line); margin-top: 2rem; }
+.foot-in { max-width: var(--wrap); margin: 0 auto; padding: 2.5rem 1.25rem 3rem; color: var(--muted); font-size: .95rem; }
+.foot-in p { max-width: 46rem; }
+.foot-brand { display: flex; align-items: center; gap: .25rem; font: 1.15rem/1.2 var(--serif); color: var(--text); }
+.legal { font-size: .85rem; }
+
+@media print { .top, .foot, .app-cta, .related, .crumbs { display: none; } }

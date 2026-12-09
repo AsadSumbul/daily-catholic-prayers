@@ -3,21 +3,110 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ave: Daily Catholic Prayers</title>
-<style>
-  :root { color-scheme: light dark; --bg: #FFF8F4; --text: #221A12; --accent: #8B4679; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #19120A; --text: #EFE0D2; --accent: #FFADE5; } }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
-  h1 { font-family: "EB Garamond", Garamond, Georgia, serif; font-weight: 500; font-size: 2.1rem; }
-  a { color: var(--accent); }
-</style>
+<title>Ave: Daily Catholic Prayers in English and Latin, for Android</title>
+<meta name="description" content="Ave is a free Android app with the traditional Catholic prayers in English and Latin, word for word from the old prayer books, with prayer reminders. Works offline.">
+<link rel="canonical" href="https://asadsumbul.github.io/daily-catholic-prayers/">
+<meta name="theme-color" content="#FFF8F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#19120A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ave: Daily Catholic Prayers">
+<meta property="og:title" content="Ave: Daily Catholic Prayers in English and Latin, for Android">
+<meta property="og:description" content="Ave is a free Android app with the traditional Catholic prayers in English and Latin, word for word from the old prayer books, with prayer reminders. Works offline.">
+<meta property="og:url" content="https://asadsumbul.github.io/daily-catholic-prayers/">
+<meta property="og:image" content="https://asadsumbul.github.io/daily-catholic-prayers/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-play-app" content="app-id=com.dailycatholicprayers.app">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/fonts/eb-garamond-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Ave: Daily Catholic Prayers", "alternateName": "Ave", "operatingSystem": "Android", "applicationCategory": "LifestyleApplication", "description": "Traditional Catholic prayers in English and Latin, with gentle prayer reminders. Works offline.", "url": "https://asadsumbul.github.io/daily-catholic-prayers/", "downloadUrl": "https://play.google.com/store/apps/details?id=com.dailycatholicprayers.app", "image": "https://asadsumbul.github.io/daily-catholic-prayers/assets/icon-512.png", "screenshot": ["https://asadsumbul.github.io/daily-catholic-prayers/assets/shots/home.webp", "https://asadsumbul.github.io/daily-catholic-prayers/assets/shots/prayer.webp", "https://asadsumbul.github.io/daily-catholic-prayers/assets/shots/search.webp", "https://asadsumbul.github.io/daily-catholic-prayers/assets/shots/reminder.webp"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Ave: Daily Catholic Prayers", "url": "https://asadsumbul.github.io/daily-catholic-prayers/"}</script>
 </head>
 <body>
-<main>
-<h1>Ave: Daily Catholic Prayers</h1>
-<p>A quiet, offline prayer app for Android.</p>
-<p><a href="privacy/">Privacy policy</a></p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="./" aria-label="Ave home"><svg class="mark" viewBox="0 0 108 108" aria-hidden="true"><path d="M50 31h8v46h-8zM39 42h30v8H39z"/></svg><span>Ave</span></a>
+  <nav aria-label="Site">
+    <a href="prayers/">Prayers</a>
+    <a href="privacy/">Privacy</a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="hero-text">
+    <h1>Daily Catholic prayers, <em>in English and Latin</em></h1>
+    <p class="lede">Ave is a quiet prayer app for Android. Each day it opens on a prayer, set under an old master painting. The traditional prayers are all there, word for word from the old prayer books, with reminders when you want them.</p>
+    <div class="cta"><a class="badge" href="https://play.google.com/store/apps/details?id=com.dailycatholicprayers.app"><img src="assets/google-play-badge.png" width="646" height="250" alt="Get it on Google Play"></a><p class="cta-note">Free. Works offline. No account.</p></div>
+  </div>
+  <figure class="hero-shot">
+    <img src="assets/shots/home.webp" width="540" height="1145" alt="Home screen of Ave with the Prayer of the Day under a painting of the Annunciation" fetchpriority="high">
+  </figure>
+</section>
+
+<figure class="band">
+  <img src="assets/art/annunciation.webp" width="1080" height="600" alt="" loading="lazy">
+  <figcaption>Petrus Christus, <cite>The Annunciation</cite>, ca. 1445. <a href="https://www.metmuseum.org/art/collection/search/435899">The Metropolitan Museum of Art</a>, public domain.</figcaption>
+</figure>
+
+<section class="feature">
+  <div class="feature-text">
+    <h2>Pray the words as they were printed</h2>
+    <p>Every prayer is copied word for word from Catholic prayer books in the public domain: the Baltimore Catechism of 1885 and the Manual of Prayers of 1888. The source sits under each prayer, so you always know where the words come from.</p>
+    <p>8 of the prayers also have their Latin text, checked against the printed page. Read them in English, in Latin, or both together.</p>
+  </div>
+  <figure class="shot"><img src="assets/shots/prayer.webp" width="540" height="1145" alt="The Hail, Holy Queen in Ave, with English, Latin and Both choices" loading="lazy"></figure>
+</section>
+
+<section class="feature flip">
+  <div class="feature-text">
+    <h2>Find a prayer by the words you remember</h2>
+    <p>Search every prayer by its title or by any line in it. Keep the ones you return to in Favorites, and write down your own prayers and intentions. They stay on your phone.</p>
+  </div>
+  <figure class="shot"><img src="assets/shots/search.webp" width="540" height="1145" alt="Searching for &quot;mother&quot; finds three prayers, with the words highlighted" loading="lazy"></figure>
+</section>
+
+<section class="feature">
+  <div class="feature-text">
+    <h2>A gentle call to prayer</h2>
+    <p>Set a reminder for morning, noon or evening, on the days you choose. A reminder can bring up one prayer in particular, like the Angelus at noon. Mark a prayer as prayed and see the days you kept: a quiet record, never a score.</p>
+  </div>
+  <figure class="shot"><img src="assets/shots/reminder.webp" width="540" height="1145" alt="Setting a prayer reminder with times of day and weekdays" loading="lazy"></figure>
+</section>
+
+<section class="prayers" aria-labelledby="prayers-h">
+  <h2 id="prayers-h">The prayers in Ave</h2>
+  <p class="sub">Read any of them here, then take them with you. <a href="prayers/">See every prayer by theme</a>.</p>
+  <div class="cats"><section class="cat"><h3>Daily Prayers</h3><ul><li><a href="prayers/sign-of-the-cross/">Sign of the Cross</a> <span class="la" title="Also in Latin">Latin</span></li><li><a href="prayers/our-father/">Our Father</a> <span class="la" title="Also in Latin">Latin</span></li><li><a href="prayers/glory-be/">Glory Be</a> <span class="la" title="Also in Latin">Latin</span></li><li><a href="prayers/act-of-faith/">Act of Faith</a></li><li><a href="prayers/act-of-hope/">Act of Hope</a></li><li><a href="prayers/act-of-love/">Act of Love</a></li><li><a href="prayers/act-of-contrition/">Act of Contrition</a></li><li><a href="prayers/angelus/">The Angelus</a> <span class="la" title="Also in Latin">Latin</span></li><li><a href="prayers/blessing-before-meals/">Blessing Before Meals</a></li><li><a href="prayers/grace-after-meals/">Grace After Meals</a></li></ul></section><section class="cat"><h3>Common Catholic Prayers</h3><ul><li><a href="prayers/hail-mary/">Hail Mary</a> <span class="la" title="Also in Latin">Latin</span></li><li><a href="prayers/apostles-creed/">Apostles&#x27; Creed</a> <span class="la" title="Also in Latin">Latin</span></li><li><a href="prayers/confiteor/">Confiteor</a></li><li><a href="prayers/hail-holy-queen/">Hail, Holy Queen</a> <span class="la" title="Also in Latin">Latin</span></li><li><a href="prayers/prayer-for-the-church/">Prayer for the Church and Civil Authorities</a></li></ul></section><section class="cat"><h3>Our Blessed Mother</h3><ul><li><a href="prayers/regina-caeli/">Regina Caeli</a> <span class="la" title="Also in Latin">Latin</span></li></ul></section></div>
+</section>
+
+<section class="private">
+  <h2>Calm and private</h2>
+  <ul class="plain">
+    <li>Everything works offline. There is no account and nothing to sign in to.</li>
+    <li>Your favorites, your own prayers, reminders and history never leave your phone.</li>
+    <li>Light and dark themes, large text and TalkBack support.</li>
+    <li>One small ad at the end of the Home screen. Never on a prayer, never in a reminder. <a href="privacy/">Privacy policy</a></li>
+  </ul>
+</section>
+
+<section class="closing">
+  <h2>Ave Maria, gratia plena</h2>
+  <p>Begin tomorrow morning with a prayer.</p>
+  <a class="badge" href="https://play.google.com/store/apps/details?id=com.dailycatholicprayers.app"><img src="assets/google-play-badge.png" width="646" height="250" alt="Get it on Google Play"></a>
+</section>
 </main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-brand"><svg class="mark" viewBox="0 0 108 108" aria-hidden="true"><path d="M50 31h8v46h-8zM39 42h30v8H39z"/></svg><span>Ave: Daily Catholic Prayers, for Android</span></p>
+    <p>Ave is an independent app and is not affiliated with or endorsed by the Catholic Church or any diocese.
+    Prayer texts are from public-domain books printed in 1885 and 1888. Paintings are public domain, from The Metropolitan Museum of Art.</p>
+    <p><a href="prayers/">All prayers</a> <span aria-hidden="true">&middot;</span> <a href="privacy/">Privacy policy</a> <span aria-hidden="true">&middot;</span> <a href="https://play.google.com/store/apps/details?id=com.dailycatholicprayers.app">Google Play</a></p>
+    <p class="legal">Google Play and the Google Play logo are trademarks of Google LLC.</p>
+  </div>
+</footer>
 </body>
 </html>
